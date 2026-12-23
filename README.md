@@ -13,7 +13,7 @@ A Playwright project for testing the Sauce Demo website, with adjusted reporting
 
 This project comes with the CB reporter already integrated. However, if you would like to integrate the CB reporter into a different project, follow these steps:
 
-Add `@cloudbeat/playwright` dependency to your project `npm i @cloudbeat/playwright --save`.
+Add `@cloudbeat/playwright` as a dev dependency to your project `npm i -D @cloudbeat/playwright`.
 
 And modify `playwright.config.ts` to use the CB reporter:
 
